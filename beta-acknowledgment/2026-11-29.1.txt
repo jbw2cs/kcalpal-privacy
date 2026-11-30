@@ -1,0 +1,27 @@
+KcalPal beta acknowledgment
+November 29, 2026 · Revision 1
+
+KcalPal is a food and nutrition logging app operated jointly by James White and Jonathan Zhou in Texas. This first test group is free and invitation-only for adult family and friends living in Texas. Participation is voluntary, and I can stop at any time.
+
+What I understand
+
+KcalPal is experimental. Food identification, calorie and macro estimates, recalled meals, and suggested targets can be incorrect. Features may change, fail, or become unavailable. I should check entries and targets and correct mistakes. The app provides general nutrition information, not medical diagnosis or treatment. I will not use its estimates to make medical or medication decisions or replace professional care.
+
+I have had an opportunity to read the notices below. They explain collection, operator and provider access, retention, deletion, and privacy requests. I will not submit medical records or another person's personal information, including information visible in photos.
+
+Privacy Notice: https://jbw2cs.github.io/kcalpal-privacy/
+Consumer Health Data Privacy Notice: https://jbw2cs.github.io/kcalpal-privacy/health-privacy.html
+
+My data choices
+
+Account storage and AI sharing are separate choices in Your data & choices. Supabase provides account storage. Optional AI features send messages, selected photos, and relevant account information to OpenAI as described in the notices. AI requires account storage. This acknowledgment does not enable either choice or authorize additional sharing.
+
+I can withdraw these choices in the app or ask the operators for help. Withdrawal does not itself delete existing information or recall data already sent. Stopping testing, signing out, or uninstalling is not account deletion. I can use Delete account or request deletion by email. The notices explain processing delays and provider, device, and backup retention limitations.
+
+Feedback and contact
+
+Feedback is voluntary. I can message the person who invited me through our usual private channel. Support and privacy requests go to jbw2cs@gmail.com. I should share only what is needed to explain an issue, crop unnecessary details from screenshots, and never send passwords, sign-in codes, or recovery tokens.
+
+My acknowledgment
+
+I am at least 18, live in Texas, will use my own account, and have read and acknowledge the testing conditions above. This acknowledgment does not waive my privacy or other legal rights.
