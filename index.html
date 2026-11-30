@@ -39,10 +39,10 @@
       <p class="eyebrow">KcalPal · United States adult beta</p>
       <h1>Privacy notice</h1>
       <p class="lede">What we collect, why we use it, and the choices you have.</p>
-      <p class="meta">Effective and last updated November 29, 2026 · Version 2026-11-29.1</p>
+      <p class="meta">Effective and last updated November 30, 2026 · Version 2026-11-30.1</p>
       <aside class="notice" aria-labelledby="release-status">
         <h2 id="release-status">The updated beta is not open yet</h2>
-        <p>The updated beta is not open to external testers. Self-service account deletion is available in the latest development build. A recovery job scheduled every five minutes attempts to finish previously requested account deletions. Processing failures can delay completion. During internal testing, only explicitly approved operator test accounts can enable account syncing and AI with separate, current in-app consent. Other accounts remain paused. Automatic photo, AI-response, and usage expiry are not yet active. If you use an earlier test build, <a href="#contact">contact us</a> for access, withdrawal, or deletion help. We will update this notice and announce those expiry schedules before opening the updated beta.</p>
+        <p>The updated beta is not open to external testers. Self-service account deletion is available in the latest development build. A recovery job scheduled every five minutes attempts to finish previously requested account deletions. Processing failures can delay completion. During internal testing, only explicitly approved operator test accounts can enable account syncing and AI with separate, current in-app consent. Other accounts remain paused. A separate hourly cleanup job is installed and has been tested with expiry disabled. Automatic photo, AI-response, and usage expiry remain off; the photo grace period has not started. We will announce the activation time here and notify existing users before enabling expiry. If you use an earlier test build, <a href="#contact">contact us</a> for access, withdrawal, or deletion help.</p>
       </aside>
 
       <section id="overview">
@@ -100,17 +100,18 @@
 
       <section id="retention">
         <h2>How long we keep information</h2>
-        <p><strong>Current service:</strong> automatic photo, AI-response, and usage cleanup is not yet active. Existing account records remain until removed through an available control or a verified request. The following schedules are selected for the updated beta and will begin only after activation is announced and the cleanup service is operating.</p>
+        <p><strong>Current service:</strong> automatic photo, AI-response, and usage expiry remain off. No activation time has been set, and the photo grace period has not started. The hourly cleanup job currently makes no expiry changes. Existing account records remain until removed through an available control or a verified request. The following schedules will apply after we announce activation, notify existing users, and enable expiry.</p>
         <table class="retention-table">
           <caption>Updated beta retention schedules</caption>
           <thead><tr><th scope="col">Information</th><th scope="col">Selected handling</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Uploaded photos</th><td>Eligible for scheduled removal after 30 days from the latest upload or replacement. Existing uploads receive a full 30-day grace from the announced activation date. Saved nutrition and recipe text remain.</td></tr>
-            <tr><th scope="row">Temporary AI recovery responses</th><td>Completed response content expires after 30 days. Request identifiers and processing metadata remain until account deletion to prevent the same request from applying a food change twice. Saved chat and food records are separate.</td></tr>
-            <tr><th scope="row">Detailed AI usage records</th><td>90 days. These records help track account usage, service costs, and failures.</td></tr>
+            <tr><th scope="row">Uploaded photos</th><td>Eligible for scheduled removal once 30 full days have passed since the latest of the upload, replacement, or announced activation time. Every existing upload receives a full 30-day grace from activation. Saved nutrition and recipe text remain.</td></tr>
+            <tr><th scope="row">Temporary AI recovery responses</th><td>Completed response content is eligible for removal 30 days after its last update, normally completion. Request identifiers and processing metadata remain until account deletion to prevent the same request from applying a food change twice. Saved chat and food records are separate.</td></tr>
+            <tr><th scope="row">Detailed AI usage records</th><td>Eligible for removal 90 days after recording. These records help track account usage, service costs, and failures.</td></tr>
             <tr><th scope="row">Daily request counters</th><td>The current UTC day plus the previous seven completed UTC days.</td></tr>
           </tbody>
         </table>
+        <p>After activation, cleanup attempts run hourly in limited batches. Removal may happen later than the eligibility time because of scheduling, failed attempts, or a backlog. We will review cleanup health daily and investigate failures. The 30-day rollout grace applies to photos only: already-old temporary AI recovery content, detailed usage records, and daily counters can be removed on the first enabled run. Food logs, saved chat messages, goals, and saved meal or recipe text are not expired by this job.</p>
         <p>Food logs, profile/target data, and saved meal or recipe text remain with the account. Removing a food entry or recipe hides it from active views but retains its stored record for synchronization until account deletion. Removing a saved meal deletes its saved-meal record, not earlier conversations or food entries referring to it. Contact us for help with a narrower erasure request.</p>
         <p>The self-service deletion process removes active account records and uploaded photos. Interrupted requests remain resumable. A server recovery job scheduled every five minutes attempts to finish previously requested deletions, including while the app is closed. Completion depends on successful processing and can require further attempts or operator help. In the latest development build, you can also reopen the app and use <strong>Continue deletion</strong>, or contact us for help. Consent, invitation, and personal beta acknowledgment records are removed with the account. Nonpersonal copies of acknowledgment document versions remain available separately. We do not preserve a personal acceptance history after account deletion by default. A minimal deletion receipt retains a random-token hash, completion status, and timestamps for recovery; after completion it contains no account identifier, email, food log, or photo. No automatic expiry is currently set for that receipt.</p>
         <p>Verification emails and privacy/support correspondence remain in the operator mailbox until manually deleted. There is currently no fixed automatic deletion schedule for those messages. You may request removal, subject to applicable legal and security retention needs. App-account deletion does not automatically remove mailbox or recipient copies.</p>
@@ -141,7 +142,7 @@
 
       <section id="changes">
         <h2>Changes to this notice</h2>
-        <p>We will post changes here with an updated date and version. Before expanding access beyond approved operator test accounts or enabling the remaining cleanup schedules, we will update the release status and communicate the applicable start date. We will seek renewed permission when required for a material change in how information is used or shared.</p>
+        <p>We will post changes here with an updated date and version. Before expanding access beyond approved operator test accounts or enabling automatic expiry, we will update the release status and communicate the applicable start date. We will seek renewed permission when required for a material change in how information is used or shared.</p>
       </section>
 
       <section id="contact" class="contact-card">
